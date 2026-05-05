@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-openai
+langchain-anthropic
+python-dotenv
+rich
+pydantic
+tree-sitter
+tree-sitter-python
